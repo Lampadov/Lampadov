@@ -22,10 +22,10 @@
 
 ### WebDFU для К1986ВЕ9х
 
-Подключаем К1986ВЕ92FI-Mini по USB, открываем страницу с диска WEBDFU и загружаем прошивку из браузера. Приложение собирается под привычный адрес `0x08000000`, а шаблон Keil выводит `printf` в COM-порт по тому же кабелю. Для работы через терминал предусмотрен DFU-загрузчик на 8 КиБ. [Проект](https://github.com/Lampadov/webdfu-milandr) · [Шаблон Keil](https://github.com/Lampadov/webdfu-milandr/tree/main/minifi-cdc-template) · [Тесты на плате](https://github.com/Lampadov/webdfu-milandr/tree/main/tools).
+Подключаем К1986ВЕ92FI-Mini по USB, открываем страницу с диска WEBDFU и загружаем прошивку из браузера. Приложение собирается под привычный адрес `0x08000000`, а шаблон Keil выводит `printf` в COM-порт по тому же кабелю. Для работы через терминал предусмотрен DFU-загрузчик на 8 КиБ. [Проект](https://github.com/Lampadov/webdfu-milandr) · [Статья на портале Миландр](https://support.milandr.ru/base/primenenie/programmirovanie-32-razryadnykh-mk/rabota-s-usb/70595/) · [Шаблон Keil](https://github.com/Lampadov/webdfu-milandr/tree/main/minifi-cdc-template) · [Тесты на плате](https://github.com/Lampadov/webdfu-milandr/tree/main/tools).
 
 <p align="center">
-  <img src="assets/webdfu-preview.png" width="520" alt="Страница WebDFU для записи, чтения и запуска прошивки">
+  <img src="assets/webdfu-preview.png" width="600" alt="Страница WebDFU для записи, чтения и запуска прошивки">
 </p>
 
 ### Другие примеры
